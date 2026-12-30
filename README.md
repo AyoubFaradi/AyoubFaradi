@@ -1,135 +1,228 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Ayoub%20Faradi&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20%C2%B7%20Mobile%20%C2%B7%20IA&descSize=20&descAlignY=58" width="100%" alt="Ayoub Faradi, développeur Full Stack, Mobile et IA" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Ayoub%20Faradi&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20%7C%20Mobile%20%7C%20IA%20Developer%20%E2%80%94%20Casablanca%2C%20Maroc&descSize=17&descAlignY=75&descAlign=50" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1100&color=00A8D6&center=true&vCenter=true&width=700&height=45&lines=Applications+web+%3A+React+%C2%B7+Laravel+%C2%B7+ASP.NET+Core;Applications+mobiles+avec+Flutter;IA+appliqu%C3%A9e+%3A+RAG+%C2%B7+Computer+Vision+%C2%B7+ML;Du+mod%C3%A8le+%C3%A0+l%27API%2C+jusqu%27au+conteneur+Docker" alt="React, Laravel, ASP.NET Core, Flutter, RAG, Computer Vision, Machine Learning, Docker" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=1200&color=00C9FF&center=true&vCenter=true&width=750&lines=Full+Stack+Developer+%7C+React+%C2%B7+Laravel+%C2%B7+Flutter;IA+%7C+Machine+Learning+%C2%B7+NLP+%C2%B7+Computer+Vision;AWS+Certified+%7C+Agile+Scrum+Master+%7C+Docker;Open+to+Stage+PFE+%E2%80%94+Disponible+d%C3%A8s+Avril+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://ayoub-faradi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-203A43?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ayoub-faradi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:ayoubfaradi05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/212656193354"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/ayoub-faradi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ayoubfaradi05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/AyoubFaradi"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://ayoub-faradi-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AyoubFaradi&color=00c9ff&style=flat-square&label=Profile+Views" />
 </p>
 
-## 👋 À propos
+---
 
-Je suis développeur à **Casablanca, Maroc** 🇲🇦. Je conçois des applications web et mobiles, et j'y intègre de l'intelligence artificielle quand elle apporte une vraie valeur.
+## 👨‍💻 Profil
 
-- 🌐 **Web** : interfaces React, API et back-offices avec Laravel, Node.js, FastAPI et ASP.NET Core
-- 📱 **Mobile** : applications Flutter connectées à des API REST
-- 🤖 **IA** : systèmes RAG, vision par ordinateur, modèles de prédiction
-- ⚙️ **DevOps** : conteneurs Docker, CI/CD et contrôles de sécurité avec GitHub Actions
+```ts
+const ayoub: Developer = {
+  name      : "Ayoub Faradi",
+  role      : "Full Stack · Mobile · IA Developer",
+  location  : "Casablanca, Maroc 🇲🇦",
+  phone     : "+212 6 20 57 79 94",
+  email     : "ayoubfaradi05@gmail.com",
+  formation : [
+    "Licence Développement Logiciel — Université Mundiapolis (en cours)",
+    "Développeur IA — Simplon Maghrib (13 projets réels)",
+    "Développeur Full Stack — OFPPT ISTA NTIC",
+  ],
+  stack     : ["React", "Laravel", "Flutter", "FastAPI", "Node.js"],
+  ia        : ["Machine Learning", "NLP", "Computer Vision", "PySpark"],
+  devops    : ["Docker", "GitHub Actions", "Kubernetes (notions)"],
+  looking   : "Stage PFE — disponible à partir d'Avril 🎯",
+  available : true,
+};
+```
 
-## 🚀 Projets phares
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/AyoubFaradi/ECommerce-ASP.NET-Core-MVC">Cartly</a></h3>
-      <p>Boutique en ligne complète : catalogue filtrable, panier, suivi des commandes, gestion du stock et espace d'administration avec rôles.</p>
-      <p><code>C#</code> <code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/AyoubFaradi/rag-multi-model-project">RAG multimodal</a></h3>
-      <p>Assistant qui indexe le texte et les images de documents PDF, puis répond aux questions depuis le web ou le mobile.</p>
-      <p><code>FastAPI</code> <code>pgvector</code> <code>OpenAI</code> <code>Streamlit</code> <code>Flutter</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/AyoubFaradi/emotion_ai">Emotion AI</a></h3>
-      <p>Reconnaissance de 7 émotions faciales en temps réel, par webcam ou image, avec comptes utilisateurs et historique des analyses.</p>
-      <p><code>TensorFlow</code> <code>FastAPI</code> <code>React</code> <code>MySQL</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/AyoubFaradi/gestionnaire-cv-ai">Gestionnaire de CV avec IA</a></h3>
-      <p>API qui génère des CV, des lettres de motivation et des emails de candidature adaptés à chaque offre d'emploi.</p>
-      <p><code>Laravel 12</code> <code>Sanctum</code> <code>OpenAI</code> <code>MySQL</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚗 <a href="https://github.com/AyoubFaradi/Estimation-du-prix-des-voitures-d-occasion">Car Price Prediction</a></h3>
-      <p>Estimation du prix des voitures d'occasion au Maroc avec un modèle Random Forest, exposé par une API et une interface web.</p>
-      <p><code>scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/AyoubFaradi/devsecops-assignement">Pipeline DevSecOps</a></h3>
-      <p>Pipeline CI/CD qui analyse le code, les dépendances et l'image Docker, et bloque les vulnérabilités critiques.</p>
-      <p><code>GitHub Actions</code> <code>CodeQL</code> <code>Bandit</code> <code>Trivy</code> <code>Flask</code></p>
-    </td>
-  </tr>
-</table>
-
-**🌍 En ligne :** [LunaVita, soins à domicile](https://lunavita-soins-domicile.vercel.app) · [Service Auto 64](https://service-auto-64.vercel.app)
-
-**📂 Aussi :** [site du Legends Club](https://github.com/AyoubFaradi/Plateforme-Officielle-du-Legends-Club) (React, Tailwind CSS) · [gestion de stock](https://github.com/AyoubFaradi/App_Gestion_Stock) (Laravel) · [authentification OpenID Connect](https://github.com/AyoubFaradi/S-curit-Full-Stack-avec-OpenID-Connect) (Keycloak)
+---
 
 ## 🧰 Stack technique
 
-| Domaine | Technologies |
-|:--|:--|
-| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **Frontend & mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
-| **Backend** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
-| **IA & data** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) |
-| **Bases de données** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) |
-| **DevOps & outils** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+### 🌐 Langages
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 
-## 💼 Parcours
+### 🧱 Backend
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Expérience**
+### 🎨 Frontend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-| Période | Rôle | Réalisations |
-|:--|:--|:--|
-| 02/2025 – 03/2025 | **Stagiaire développeur**, SOMAPORT | Application interne de gestion des conteneurs avec React, Laravel et MySQL |
-| 06/2024 – 11/2025 | **Technicien informatique**, Derb Ghallef | Diagnostic, réparation de matériel et configuration de systèmes |
-| 04/2024 – 05/2025 | **Développeur web**, Hackathon OFPPT | Applications web créées en équipe lors de deux éditions |
+### 📱 Mobile
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-**Formation**
+### 🤖 Intelligence Artificielle & Data
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-7B16FF?style=flat-square&logo=openai&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-00897B?style=flat-square&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 
-| Période | Formation | Établissement |
-|:--|:--|:--|
-| 09/2025 – Présent | Licence en Développement Logiciel | Université Mundiapolis, Casablanca |
-| 06/2025 – 01/2026 | Développeur IA, 13 projets réalisés | Simplon Maghrib |
-| 09/2023 – 06/2025 | Développeur Full Stack | OFPPT, ISTA NTIC |
+### 🗄️ Bases de données
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+### ☁️ DevOps & Outils
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 💼 Expérience professionnelle
+
+### 🏢 SOMAPORT — Stage d'observation *(02/2025 – 03/2025)*
+> Développement d'une **application interne de gestion des conteneurs** avec ReactJS, Laravel et MySQL.
+
+### 🛠️ Marché Derb Ghallef — Technicien Informatique *(06/2024 – 11/2025)*
+> Diagnostic et réparation de matériel informatique, installation de logiciels et configuration des systèmes.
+
+### 🏆 Hackathon académique OFPPT — Développeur Web *(04/2024 – 05/2025)*
+> Création d'applications web innovantes **en équipe** lors de deux éditions du hackathon académique OFPPT.
+
+---
+
+## 🚀 Projets académiques
+
+### 🧠 [Emotion AI — Application d'Analyse des Sentiments](https://github.com/AyoubFaradi/emotion_ai)
+> Application IA basée sur **Machine Learning et NLP** avec analyse des émotions en temps réel.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-7B16FF?style=flat-square&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logoColor=white)
+
+---
+
+### 📦 [App Gestion Stock — Gestion pour Magasin Informatique](https://github.com/AyoubFaradi/App_Gestion_Stock)
+> Application web **CRUD complète** de gestion de stock pour magasin informatique.
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+---
+
+### ⚕️ [ObesiTrack — Suivi et Analyse de l'Obésité](https://github.com/AyoubFaradi/ObesiTrack-App)
+> Application intelligente intégrant des **modèles ML pour la prédiction des risques** de santé.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+---
+
+## 🎓 Formation
+
+| Période | Diplôme / Formation | Établissement |
+|---------|---------------------|---------------|
+| 09/2025 – Présent | Licence en Développement Logiciel *(en cours)* | Université Mundiapolis, Casablanca |
+| 06/2025 – 01/2026 | Développeur IA — 13 projets réels | Simplon Maghrib |
+| 09/2023 – 06/2025 | Développeur Full Stack | OFPPT – ISTA NTIC |
 | 09/2022 – 06/2023 | Baccalauréat Sciences Physiques | Lycée Hoummane El Fetouaki |
 
-<details>
-<summary><b>🏅 Certifications et langues</b></summary>
-<br />
+---
 
-**Certifications**
+## 🏅 Certifications
 
-- AWS Academy Cloud Foundations (2026)
-- Développement IA (janvier 2026)
-- Scrum Master et Agile (janvier 2025)
-- Python (2025)
-- SQL, PHP et ReactJS (2024)
+<p>
+  <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Foundations_2026-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Développement_AI-Janvier_2026-7B16FF?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Master_Scrum-Janvier_2025-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-Janvier_2025-0052CC?style=flat-square&logo=jira&logoColor=white" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-Certifié_2025-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-Certifié_2024-336791?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-Certifié_2024-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/ReactJS-Certifié_2024-61DAFB?style=flat-square&logo=react&logoColor=black" />
+</p>
 
-**Langues** : arabe (langue maternelle), français (courant, professionnel), anglais (technique)
+---
 
-</details>
+## 🌍 Langues
 
-## 📊 Activité GitHub
+| Langue | Niveau |
+|--------|--------|
+| 🇲🇦 Arabe | Langue maternelle |
+| 🇫🇷 Français | Courant — professionnel |
+| 🇬🇧 Anglais | Technique / opérationnel |
+
+---
+
+## 📊 Statistiques GitHub
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AyoubFaradi&theme=tokyonight&hide_border=true&locale=fr" alt="Série de contributions" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AyoubFaradi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyoubFaradi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="160" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoubFaradi&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Graphique d'activité" />
+  <img src="https://streak-stats.demolab.com?user=AyoubFaradi&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AyoubFaradi&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🐍 Contribution Graph
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyoubFaradi/AyoubFaradi/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/AyoubFaradi/AyoubFaradi/output/github-contribution-grid-snake.svg" width="100%" alt="Animation des contributions" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AyoubFaradi/AyoubFaradi/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/AyoubFaradi/AyoubFaradi/output/github-contribution-grid-snake.svg" alt="Snake animation" />
   </picture>
 </p>
 
+---
+
 ## 📫 Me contacter
 
-Une idée, un projet ou une question ? Écrivez-moi par [email](mailto:ayoubfaradi05@gmail.com), sur [LinkedIn](https://www.linkedin.com/in/ayoub-faradi/) ou sur WhatsApp au [+212 656 193 354](https://wa.me/212656193354).
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayoub-faradi/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ayoubfaradi05@gmail.com?subject=Contact%20depuis%20GitHub&body=Bonjour%20Ayoub%2C%0A">
+    <img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://ayoub-faradi-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Voir%20mes%20travaux-4CAF50?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://wa.me/+212620577994">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B212%206%2020%2057%2079%2094-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer" width="100%" alt="" />
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+
+<p align="center">
+  <sub>✨ Merci d'avoir visité mon profil — N'hésite pas à ⭐ mes projets ou à me contacter pour collaborer 🤝</sub>
+</p>
+
+
+ameliorer tous je veux un tres bon profile de github supprimer cherche de stage a partir avril et numero de telephone +212656193354
